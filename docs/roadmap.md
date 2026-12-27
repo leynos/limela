@@ -133,6 +133,11 @@
       triggers, and the communication plan; acceptance: checklist reviewed by
       the architecture group.
 
-Out of scope for this roadmap: IMAP write-back automation, dashboard
-visualization, and downstream Telephone rule authoring. These follow once the
-core pipeline reaches production readiness.
+Out of scope for this production pipeline roadmap: IMAP write-back automation,
+production dashboard visualization, and downstream Telephone rule authoring.
+These follow once the core pipeline reaches production readiness.
+
+The [constellation atlas design](limela-visualization-design.md) proposes a
+separate, bounded historical replay demonstrator that need not wait for the
+production services. Its delivery sequence remains subject to ratification;
+it does not change the completion criteria of this roadmap.
