@@ -104,6 +104,8 @@ Limela is built on powerful foundations:
 - **[Roadmap](docs/roadmap.md)** — Development phases and current status
 - **[Pipeline Design](docs/limela-pipeline-design.md)** — Comprehensive
   architectural documentation
+- **[Constellation atlas design](docs/limela-visualization-design.md)** —
+  Proposed historical replay and interactive Three.js visualization
 - **[ADR-001][adr-001]** — Knowledge graph implementation decision
 - **[Testing Guide](docs/rust-testing-with-rstest-fixtures.md)** — Testing
   strategies and patterns
